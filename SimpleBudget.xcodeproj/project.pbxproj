@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A3F3CFF42F7C1C8600589DB8 /* PreviewData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F3CFF32F7C1C8600589DB8 /* PreviewData.swift */; };
+		A3F3CFF62F7C213B00589DB8 /* EditTransactionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3F3CFF52F7C213B00589DB8 /* EditTransactionView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A3F3CFDD2F7AC85F00589DB8 /* SimpleBudget.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SimpleBudget.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A3F3CFF32F7C1C8600589DB8 /* PreviewData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewData.swift; sourceTree = "<group>"; };
+		A3F3CFF52F7C213B00589DB8 /* EditTransactionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditTransactionView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +41,8 @@
 			children = (
 				A3F3CFDF2F7AC85F00589DB8 /* SimpleBudget */,
 				A3F3CFDE2F7AC85F00589DB8 /* Products */,
+				A3F3CFF32F7C1C8600589DB8 /* PreviewData.swift */,
+				A3F3CFF52F7C213B00589DB8 /* EditTransactionView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +128,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A3F3CFF62F7C213B00589DB8 /* EditTransactionView.swift in Sources */,
+				A3F3CFF42F7C1C8600589DB8 /* PreviewData.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
